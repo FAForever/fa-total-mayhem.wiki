@@ -11,7 +11,7 @@
     <tbody>
         <tr>
             <td align="right"><strong>Source:</strong></td>
-            <td><a href="Forged Alliance Forever">Forged Alliance<br />Forever</a></td>
+            <td><a href="Total Mayhem">Total Mayhem</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
@@ -81,7 +81,7 @@
     </tbody>
 </table>
 
-"Templar" is an Aeon hover unit included in *Forged Alliance Forever*.
+"Templar" is an Aeon hover unit included in *Total Mayhem*.
 It is classified as a tech 2 advanced tank hunter unit.
 <p><error:buildable unit with no build description></p>
 

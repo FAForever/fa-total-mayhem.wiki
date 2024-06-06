@@ -1,6 +1,6 @@
 <brewwikisidebar>
 <details markdown="1">
-<summary>[Show] <a href="Forged Alliance Forever">Forged Alliance Forever</a></summary>
+<summary>[Show] <a href="Total Mayhem">Total Mayhem</a></summary>
 <p>
 <table>
 <tr>

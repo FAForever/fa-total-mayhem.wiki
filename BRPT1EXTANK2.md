@@ -11,7 +11,7 @@
     <tbody>
         <tr>
             <td align="right"><strong>Source:</strong></td>
-            <td><a href="Forged Alliance Forever">Forged Alliance<br />Forever</a></td>
+            <td><a href="Total Mayhem">Total Mayhem</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
@@ -81,7 +81,7 @@
     </tbody>
 </table>
 
-"Yath-Us" is a Seraphim seabed amphibious unit included in *Forged Alliance Forever*.
+"Yath-Us" is a Seraphim seabed amphibious unit included in *Total Mayhem*.
 It is classified as a tech 1 advanced assault tank unit.
 <p><error:buildable unit with no build description></p>
 

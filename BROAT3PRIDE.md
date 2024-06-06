@@ -11,7 +11,7 @@
     <tbody>
         <tr>
             <td align="right"><strong>Source:</strong></td>
-            <td><a href="Forged Alliance Forever">Forged Alliance<br />Forever</a></td>
+            <td><a href="Total Mayhem">Total Mayhem</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
@@ -101,7 +101,7 @@
     </tbody>
 </table>
 
-"Illuminate Pride" is an Aeon aircraft unit included in *Forged Alliance Forever*.
+"Illuminate Pride" is an Aeon aircraft unit included in *Total Mayhem*.
 It is classified as a prototype flying fortress unit.
 <p><error:buildable unit with no build description></p>
 
